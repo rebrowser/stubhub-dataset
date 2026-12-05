@@ -1,141 +1,142 @@
 "_primaryKey","_firstSeenAt","_lastSeenAt","venueId","name","addressCity","addressFull","addressCountryCode","addressCountry","timezoneOffset"
-"4728","2025-10-10 00:03:12.716","2026-12-03 07:58:29.582",4728,"Delta Center","Salt Lake City","Salt Lake City, UT, USA","US","USA",-21600000
-"70408","2025-10-10 00:43:44.999","2026-12-03 07:58:29.582",70408,"Chase Center","San Francisco","San Francisco, CA, USA","US","USA",-25200000
-"8381","2025-10-10 00:33:52.329","2026-12-03 07:58:28.328",8381,"Moda Center - Complex","Portland","Portland, OR, USA","US","USA",-25200000
-"2578","2025-10-10 00:31:17.223","2026-12-03 07:58:28.328",2578,"State Farm Arena","Atlanta","Atlanta, GA, USA","US","USA",-14400000
-"2366","2025-10-10 00:34:37.568","2026-12-03 07:58:28.328",2366,"Kaseya Center","Miami","Miami, FL, USA","US","USA",-14400000
-"6911","2025-10-10 00:31:40.993","2026-12-03 07:58:28.328",6911,"Spectrum Center","Charlotte","Charlotte, NC, USA","US","USA",-14400000
-"2915","2025-10-10 00:39:59.508","2026-12-03 07:58:27.830",2915,"Smoothie King Center","New Orleans","New Orleans, LA, USA","US","USA",-18000000
-"4478","2025-10-10 00:39:51.358","2026-12-03 07:58:27.830",4478,"FedExForum","Memphis","Memphis, TN, USA","US","USA",-18000000
-"2333","2025-10-10 00:01:51.664","2026-12-03 07:58:27.830",2333,"Capital One Arena","Washington","Washington, DC, USA","US","USA",-14400000
-"2447","2025-10-10 00:31:27.461","2026-12-03 07:58:26.967",2447,"Kia Center (Formerly Amway Center)","Orlando","Orlando, FL, USA","US","USA",-14400000
-"37407","2025-10-10 00:38:22.874","2026-12-03 07:58:26.967",37407,"Fiserv Forum","Milwaukee","Milwaukee, WI, USA","US","USA",-18000000
-"3708","2025-10-10 00:00:07.702","2026-12-03 07:58:26.967",3708,"Madison Square Garden","New York","New York, NY, USA","US","USA",-14400000
-"4319","2025-10-10 00:00:28.267","2026-12-03 07:58:26.474",4319,"Xfinity Mobile Arena (formerly Wells Fargo Center Philadelphia)","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
-"2747","2025-10-10 00:33:41.585","2026-12-03 07:58:25.664",2747,"Gainbridge Fieldhouse","Indianapolis","Indianapolis, IN, USA","US","USA",-18000000
-"150077022","2025-10-10 00:34:11.208","2026-12-03 07:58:25.664",150077022,"Intuit Dome","Inglewood","Inglewood, CA, USA","US","USA",-28800000
-"2242","2025-10-10 00:03:05.005","2026-12-03 07:58:25.664",2242,"Ball Arena","Denver","Denver, CO, USA","US","USA",-25200000
-"4533","2025-10-10 00:41:52.394","2026-12-03 07:58:25.400",4533,"Frost Bank Center (Formerly AT&T Center)","San Antonio","San Antonio, TX, USA","US","USA",-21600000
-"4577","2025-10-10 00:35:47.818","2026-12-03 07:58:25.400",4577,"American Airlines Center","Dallas","Dallas, TX, USA","US","USA",-21600000
-"3254","2025-10-10 00:33:07.952","2026-12-03 07:58:25.400",3254,"Target Center","Minneapolis","Minneapolis, MN, USA","US","USA",-18000000
-"23645","2025-10-10 00:34:04.056","2026-12-03 07:58:25.400",23645,"Golden 1 Center","Sacramento","Sacramento, CA, USA","US","USA",-28800000
-"1694","2025-10-10 00:40:33.171","2026-12-03 07:58:24.635",1694,"Mortgage Matchup Center (formerly PHX Arena)","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
-"4706","2025-10-10 00:35:53.319","2026-12-03 07:58:24.635",4706,"Toyota Center","Houston","Houston, TX, USA","US","USA",-21600000
-"26803","2025-10-10 00:14:15.428","2026-12-03 07:58:24.522",26803,"Little Caesars Arena","Detroit","Detroit, MI, USA","US","USA",-14400000
-"17278","2025-10-10 00:31:48.923","2026-12-03 07:58:24.522",17278,"Barclays Center","Brooklyn","Brooklyn, NY, USA","US","USA",-14400000
-"4090","2025-10-10 00:42:36.854","2026-12-03 07:58:23.692",4090,"Paycom Center","Oklahoma City","Oklahoma City, OK, USA","US","USA",-21600000
-"1934","2025-10-10 00:26:49.954","2026-12-03 07:58:23.198",1934,"Crypto.com Arena","Los Angeles","Los Angeles, CA, USA","US","USA",-28800000
-"6656","2025-10-10 00:20:22.581","2026-12-03 07:58:21.769",6656,"TD Garden","Boston","Boston, MA, USA","US","USA",-18000000
-"4026","2025-10-10 00:33:09.916","2026-12-03 07:58:21.769",4026,"Rocket Arena (formerly Rocket Mortgage FieldHouse)","Cleveland","Cleveland, OH, USA","US","USA",-18000000
-"2734","2025-10-10 00:02:50.301","2026-12-03 07:58:21.019",2734,"United Center","Chicago","Chicago, IL, USA","US","USA",-21600000
-"92855","2025-10-10 02:03:10.915","2026-12-03 07:58:16.364",92855,"Moody Center","Austin","Austin, TX, USA","US","USA",-21600000
-"67069","2026-11-19 22:43:54.305","2026-12-03 07:57:46.509",67069,"UPMC Events Center at Robert Morris University","Moon Township","Moon Township, PA, USA","US","USA",-18000000
-"23431","2026-11-19 22:43:57.019","2026-12-03 07:57:46.244",23431,"Alaska Airlines Center","Anchorage","Anchorage, AK, USA","US","USA",-32400000
-"4198","2026-09-30 22:04:02.444","2026-12-03 07:57:42.285",4198,"Gill Coliseum","Corvallis","Corvallis, OR, USA","US","USA",-28800000
-"20400","2026-12-03 07:57:41.415","2026-12-03 07:57:41.415",20400,"Matthew Knight Arena","Eugene","Eugene, OR, USA","US","USA",-28800000
-"4512","2026-09-18 14:53:37.158","2026-12-03 07:57:41.415",4512,"Memorial Gymnasium","Nashville","Nashville, TN, USA","US","USA",-21600000
-"4267","2026-10-26 22:04:33.912","2026-12-03 07:57:41.415",4267,"Liacouras Center","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
-"2588","2025-10-10 01:40:43.364","2026-12-03 07:57:41.415",2588,"Stegeman Coliseum","Athens","Athens, GA, USA","US","USA",-18000000
-"14992","2026-10-19 22:03:55.158","2026-12-03 07:57:23.565",14992,"Viejas Arena","San Diego","San Diego, CA, USA","US","USA",-28800000
-"94210","2025-10-10 00:01:30.607","2026-12-03 07:56:50.042",94210,"Climate Pledge Arena","Seattle","Seattle, WA, USA","US","USA",-25200000
-"1848","2025-10-10 00:26:52.560","2026-12-03 07:56:50.042",1848,"Honda Center","Anaheim","Anaheim, CA, USA","US","USA",-25200000
-"23463","2025-10-10 00:02:42.755","2026-12-03 07:56:50.042",23463,"T-Mobile Arena","Las Vegas","Las Vegas, NV, USA","US","USA",-25200000
-"4063","2025-10-10 00:02:25.875","2026-12-03 07:56:49.444",4063,"Nationwide Arena","Columbus","Columbus, OH, USA","US","USA",-14400000
-"3573","2025-10-10 00:21:42.904","2026-12-03 07:56:48.699",3573,"KeyBank Center","Buffalo","Buffalo, NY, USA","US","USA",-14400000
-"92856","2025-10-10 00:00:25.076","2026-12-03 07:56:48.660",92856,"UBS Arena","Elmont","Elmont, NY, USA","US","USA",-18000000
-"3750","2025-10-10 00:00:11.725","2026-12-03 07:56:48.660",3750,"Prudential Center","Newark","Newark, NJ, USA","US","USA",-18000000
-"9243","2025-10-10 05:00:09.845","2026-12-03 07:56:47.836",9243,"AT&T Stadium","Arlington","Arlington, TX, USA","US","USA",-21600000
-"3263","2025-10-10 00:06:24.438","2026-12-03 07:56:47.361",3263,"Grand Casino Arena","Saint Paul","Saint Paul, MN, USA","US","USA",-21600000
-"10974","2025-10-10 00:00:59.695","2026-12-03 07:56:47.361",10974,"PPG Paints Arena","Pittsburgh","Pittsburgh, PA, USA","US","USA",-18000000
-"6983","2025-10-10 00:04:45.375","2026-12-03 07:56:46.354",6983,"Amerant Bank Arena (Formerly FLA Live Arena)","Sunrise","Sunrise, FL, USA","US","USA",-18000000
-"4523","2025-10-10 00:00:00.016","2026-12-03 07:56:46.288",4523,"Bridgestone Arena","Nashville","Nashville, TN, USA","US","USA",-21600000
-"18429","2025-10-11 06:28:41.690","2026-12-03 07:56:46.288",18429,"Lenovo Center (formerly PNC Arena)","Raleigh","Raleigh, NC, USA","US","USA",-18000000
-"2513","2025-10-10 00:00:03.475","2026-12-03 07:56:44.789",2513,"Benchmark International Arena (Formerly Amalie Arena)","Tampa","Tampa, FL, USA","US","USA",-18000000
-"2039","2025-10-10 00:02:04.525","2026-12-03 07:56:44.519",2039,"SAP Center","San Jose","San Jose, CA, USA","US","USA",-28800000
-"3356","2025-10-10 00:03:56.436","2026-12-03 07:56:42.873",3356,"Enterprise Center","St. Louis","St. Louis, MO, USA","US","USA",-21600000
-"4750","2026-01-16 22:59:46.442","2026-12-03 07:55:34.458",4750,"Rice Eccles Stadium","Salt Lake City","Salt Lake City, UT, USA","US","USA",-25200000
-"24207","2025-10-10 05:00:17.362","2026-12-03 07:55:17.380",24207,"US Bank Stadium","Minneapolis","Minneapolis, MN, USA","US","USA",-21600000
-"4509","2025-10-10 05:01:28.037","2026-12-03 07:55:17.380",4509,"Nissan Stadium","Nashville","Nashville, TN, USA","US","USA",-21600000
-"2346","2025-10-10 05:05:34.487","2026-12-03 07:55:17.380",2346,"EverBank Stadium","Jacksonville","Jacksonville, FL, USA","US","USA",-18000000
-"2309","2025-10-10 05:00:12.427","2026-12-03 07:55:17.380",2309,"Northwest Stadium (Formerly Commanders Field)","Landover","Landover, MD, USA","US","USA",-18000000
-"4695","2025-10-10 05:00:17.250","2026-12-03 07:55:16.917",4695,"Reliant Stadium","Houston","Houston, TX, USA","US","USA",-21600000
-"3130","2025-10-10 05:04:22.016","2026-12-03 07:55:16.917",3130,"Ford Field","Detroit","Detroit, MI, USA","US","USA",-18000000
-"86298","2025-10-10 05:00:18.295","2026-12-03 07:55:16.917",86298,"Allegiant Stadium","Las Vegas","Las Vegas, NV, USA","US","USA",-28800000
-"4866","2025-10-11 05:06:39.879","2026-12-03 07:55:16.028",4866,"Lumen Field at Lumen Field Event - Complex","Seattle","Seattle, WA, USA","US","USA",-28800000
-"20763","2025-10-10 05:01:09.712","2026-12-03 07:55:15.406",20763,"Levi's Stadium","Santa Clara","Santa Clara, CA, USA","US","USA",-28800000
-"2506","2025-10-10 05:00:04.430","2026-12-03 07:55:14.984",2506,"Raymond James Stadium","Tampa","Tampa, FL, USA","US","USA",-18000000
-"3866","2025-10-10 05:00:19.252","2026-12-03 07:55:14.697",3866,"Bank of America Stadium","Charlotte","Charlotte, NC, USA","US","USA",-18000000
-"81702","2025-10-10 05:00:02.780","2026-12-03 07:55:14.697",81702,"SoFi Stadium","Inglewood","Inglewood, CA, USA","US","USA",-28800000
-"4268","2025-10-10 05:01:55.777","2026-12-03 07:55:14.697",4268,"Lincoln Financial Field","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
-"12236","2025-10-10 05:00:06.663","2026-12-03 07:55:14.691",12236,"MetLife Stadium","East Rutherford","East Rutherford, NJ, USA","US","USA",-18000000
-"1695","2025-10-10 05:00:10.559","2026-12-03 07:55:14.691",1695,"State Farm Stadium","Glendale","Glendale, AZ, USA","US","USA",-25200000
-"3297","2025-10-10 05:02:37.861","2026-12-03 07:55:14.691",3297,"GEHA Field at Arrowhead Stadium","Kansas City","Kansas City, MO, USA","US","USA",-21600000
-"2932","2025-10-10 05:03:18.475","2026-12-03 07:55:14.305",2932,"Caesars Superdome","New Orleans","New Orleans, LA, USA","US","USA",-21600000
-"27372","2025-10-10 05:00:05.510","2026-12-03 07:55:14.305",27372,"Mercedes-Benz Stadium","Atlanta","Atlanta, GA, USA","US","USA",-18000000
-"2970","2025-10-10 05:00:43.620","2026-12-03 07:55:14.305",2970,"M&T Bank Stadium","Baltimore","Baltimore, MD, USA","US","USA",-18000000
-"4339","2025-10-10 05:00:20.383","2026-12-03 07:55:13.431",4339,"Acrisure Stadium","Pittsburgh","Pittsburgh, PA, USA","US","USA",-18000000
-"150217721","2026-02-11 00:22:40.178","2026-12-03 07:55:12.319",150217721,"Highmark Stadium","Orchard Park","Orchard Park, NY, USA","US","USA",-18000000
-"3027","2025-10-11 05:06:22.911","2026-12-03 07:55:11.461",3027,"Gillette Stadium","Foxborough","Foxborough, MA, USA","US","USA",-18000000
-"2390","2025-10-10 05:00:08.977","2026-12-03 07:55:08.219",2390,"Hard Rock Stadium - Complex","Miami","Miami, FL, USA","US","USA",-18000000
-"2234","2025-10-10 05:02:18.388","2026-12-03 07:55:08.219",2234,"Empower Field at Mile High","Denver","Denver, CO, USA","US","USA",-25200000
-"4914","2025-10-10 16:04:25.421","2026-12-03 07:55:08.219",4914,"Lambeau Field","Green Bay","Green Bay, WI, USA","US","USA",-21600000
-"3976","2025-10-10 05:00:18.883","2026-12-03 07:55:05.972",3976,"Paycor Stadium (formerly Paul Brown Stadium)","Cincinnati","Cincinnati, OH, USA","US","USA",-18000000
-"6306","2025-10-10 05:02:48.313","2026-12-03 07:55:02.754",6306,"Lucas Oil Stadium","Indianapolis","Indianapolis, IN, USA","US","USA",-18000000
-"3995","2025-10-10 05:00:48.539","2026-12-03 07:55:02.754",3995,"Huntington Bank Field (Formerly Cleveland Browns Stadium)","Cleveland","Cleveland, OH, USA","US","USA",-18000000
-"2718","2025-10-10 05:04:51.629","2026-12-03 07:55:02.735",2718,"Soldier Field","Chicago","Chicago, IL, USA","US","USA",-21600000
-"2176","2025-10-10 22:01:40.373","2026-12-03 07:54:51.233",2176,"Petco Park - Complex","San Diego","San Diego, CA, USA","US","USA",-25200000
-"85028","2025-10-10 22:01:40.373","2026-12-03 07:54:51.233",85028,"Globe Life Field","Arlington","Arlington, TX, USA","US","USA",-18000000
-"4867","2025-10-10 22:01:49.731","2026-12-03 07:54:50.320",4867,"T-Mobile Park","Seattle","Seattle, WA, USA","US","USA",-25200000
-"3117","2025-10-10 22:01:42.521","2026-12-03 07:54:49.427",3117,"Fifth Third Park (Formerly Comerica Park)","Detroit","Detroit, MI, USA","US","USA",-14400000
-"4686","2025-10-25 22:03:11.162","2026-12-03 07:54:49.427",4686,"Daikin Park - Complex","Houston","Houston, TX, USA","US","USA",-18000000
-"6007","2025-10-15 22:02:22.565","2026-12-03 07:54:48.624",6007,"Nationals Park - Complex","Washington","Washington, DC, USA","US","USA",-14400000
-"26643","2025-10-10 22:01:40.373","2026-12-03 07:54:48.624",26643,"Truist Park","Atlanta","Atlanta, GA, USA","US","USA",-14400000
-"4241","2025-10-10 22:01:40.373","2026-12-03 07:54:48.624",4241,"Citizens Bank Park","Philadelphia","Philadelphia, PA, USA","US","USA",-14400000
-"2218","2025-10-25 22:03:11.162","2026-12-03 07:54:47.379",2218,"Coors Field","Denver","Denver, CO, USA","US","USA",-21600000
-"1780","2025-10-24 22:00:26.789","2026-12-03 07:54:46.061",1780,"Angel Stadium","Anaheim","Anaheim, CA, USA","US","USA",-25200000
-"3313","2025-10-15 22:02:22.565","2026-12-03 07:54:45.529",3313,"Kauffman Stadium","Kansas City","Kansas City, MO, USA","US","USA",-18000000
-"4350","2025-10-11 22:00:08.492","2026-12-03 07:54:45.529",4350,"PNC Park","Pittsburgh","Pittsburgh, PA, USA","US","USA",-14400000
-"3844","2025-10-24 22:00:26.789","2026-12-03 07:54:45.529",3844,"Yankee Stadium","Bronx","Bronx, NY, USA","US","USA",-14400000
-"1647","2025-10-11 22:00:08.492","2026-12-03 07:54:45.204",1647,"Chase Field","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
-"4009","2025-10-10 22:01:40.373","2026-12-03 07:54:44.384",4009,"Progressive Field","Cleveland","Cleveland, OH, USA","US","USA",-14400000
-"2522","2025-10-10 22:01:40.373","2026-12-03 07:54:42.749",2522,"Tropicana Field","St. Petersburg","St. Petersburg, FL, USA","US","USA",-14400000
-"8399","2025-10-31 22:00:31.540","2026-12-03 07:54:41.391",8399,"Citi Field","Flushing","Flushing, NY, USA","US","USA",-14400000
-"83918","2025-10-11 22:00:08.492","2026-12-03 07:54:41.366",83918,"Sutter Health Park","Sacramento","Sacramento, CA, USA","US","USA",-25200000
-"3969","2025-10-31 22:00:12.117","2026-12-03 07:54:39.187",3969,"Great American Ball Park","Cincinnati","Cincinnati, OH, USA","US","USA",-14400000
-"2978","2025-10-31 22:00:23.461","2026-12-03 07:54:37.929",2978,"Oriole Park at Camden Yards","Baltimore","Baltimore, MD, USA","US","USA",-14400000
-"16540","2025-10-11 06:57:25.941","2026-12-03 07:54:37.929",16540,"loanDepot Park","Miami","Miami, FL, USA","US","USA",-14400000
-"5765","2025-10-10 22:01:40.373","2026-12-03 07:54:36.035",5765,"Rate Field","Chicago","Chicago, IL, USA","US","USA",-18000000
-"4944","2025-10-10 16:05:59.692","2026-12-03 07:54:34.592",4944,"American Family Field","Milwaukee","Milwaukee, WI, USA","US","USA",-18000000
-"1817","2025-10-11 05:10:13.933","2026-12-03 07:54:34.592",1817,"UNIQLO Field at Dodger Stadium","Los Angeles","Los Angeles, CA, USA","US","USA",-25200000
-"3340","2025-10-15 22:02:22.565","2026-12-03 07:54:33.720",3340,"Busch Stadium","St. Louis","St. Louis, MO, USA","US","USA",-18000000
-"1989","2025-10-25 22:03:11.162","2026-12-03 07:54:31.685",1989,"Oracle Park","San Francisco","San Francisco, CA, USA","US","USA",-25200000
-"10901","2025-10-11 22:00:08.492","2026-12-03 07:54:31.073",10901,"Target Field","Minneapolis","Minneapolis, MN, USA","US","USA",-18000000
-"2737","2025-10-10 22:01:40.373","2026-12-03 07:54:30.795",2737,"Wrigley Field","Chicago","Chicago, IL, USA","US","USA",-18000000
-"3025","2025-10-15 22:02:22.565","2026-12-03 07:54:29.753",3025,"Fenway Park","Boston","Boston, MA, USA","US","USA",-14400000
-"36251","2025-11-20 22:01:13.756","2026-12-03 07:54:16.868",36251,"CACTI Park of the Palm Beaches","West Palm Beach","West Palm Beach, FL, USA","US","USA",-14400000
-"2433","2025-11-05 22:00:12.146","2026-12-03 07:54:16.868",2433,"Roger Dean Stadium","Jupiter","Jupiter, FL, USA","US","USA",-14400000
-"6028","2025-11-14 22:00:12.956","2026-12-03 07:54:16.531",6028,"Peoria Sports Complex","Peoria","Peoria, AZ, USA","US","USA",-25200000
-"1682","2025-11-06 22:00:08.505","2026-12-03 07:54:16.531",1682,"Surprise Stadium","Surprise","Surprise, AZ, USA","US","USA",-25200000
-"1688","2025-11-21 22:00:26.517","2026-12-03 07:54:16.531",1688,"Tempe Diablo Stadium","Tempe","Tempe, AZ, USA","US","USA",-25200000
-"20263","2025-11-05 22:00:07.199","2026-12-03 07:54:16.531",20263,"Salt River Fields at Talking Stick","Scottsdale","Scottsdale, AZ, USA","US","USA",-25200000
-"2492","2025-11-05 22:00:12.146","2026-12-03 07:54:14.000",2492,"Ed Smith Stadium","Sarasota","Sarasota, FL, USA","US","USA",-14400000
-"92911","2025-11-29 22:03:48.324","2026-12-03 07:54:14.000",92911,"TD Ballpark","Dunedin","Dunedin, FL, USA","US","USA",-14400000
-"37561","2025-11-27 22:00:40.175","2026-12-03 07:54:14.000",37561,"BayCare Ballpark","Clearwater","Clearwater, FL, USA","US","USA",-14400000
-"84549","2025-11-22 22:00:40.934","2026-12-03 07:54:13.490",84549,"Clover Park","Port Saint Lucie","Port Saint Lucie, FL, USA","US","USA",-18000000
-"39553","2025-11-25 22:00:22.808","2026-12-03 07:54:13.490",39553,"Lee Health Sports Complex","Fort Myers","Fort Myers, FL, USA","US","USA",-18000000
-"20282","2025-11-05 22:00:07.535","2026-12-03 07:54:13.490",20282,"JetBlue Park","Fort Myers","Fort Myers, FL, USA","US","USA",-18000000
-"20289","2025-11-06 22:00:02.495","2026-12-03 07:54:13.249",20289,"Goodyear Ballpark","Goodyear","Goodyear, AZ, USA","US","USA",-25200000
-"94129","2025-11-30 22:00:13.020","2026-12-03 07:54:13.249",94129,"Hohokam Stadium","Mesa","Mesa, AZ, USA","US","USA",-25200000
-"2497","2025-11-25 22:00:15.577","2026-12-03 07:54:12.095",2497,"Publix Field At Joker Marchant Stadium","Lakeland","Lakeland, FL, USA","US","USA",-18000000
-"2501","2025-11-05 22:00:13.079","2026-12-03 07:54:12.095",2501,"George M. Steinbrenner Field","Tampa","Tampa, FL, USA","US","USA",-18000000
-"25211","2025-11-06 22:00:02.495","2026-12-03 07:54:10.618",25211,"Sloan Park","Mesa","Mesa, AZ, USA","US","USA",-25200000
-"10585","2025-11-06 22:00:05.784","2026-12-03 07:54:10.618",10585,"Camelback Ranch","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
-"2503","2025-11-22 22:00:37.977","2026-12-03 07:54:09.651",2503,"LECOM Park","Bradenton","Bradenton, FL, USA","US","USA",-18000000
-"66433","2025-11-19 22:01:57.017","2026-12-03 07:54:09.651",66433,"CoolToday Park","Venice","Venice, FL, USA","US","USA",-18000000
-"1678","2025-11-30 22:00:18.518","2026-12-03 07:54:07.642",1678,"Scottsdale Stadium","Scottsdale","Scottsdale, AZ, USA","US","USA",-25200000
-"67939","2025-11-24 22:00:06.294","2026-12-03 07:54:07.642",67939,"American Family Fields of Phoenix","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
-"20291","2025-11-05 22:00:07.535","2026-12-03 07:53:27.197",20291,"Charlotte Sports Park","Port Charlotte","Port Charlotte, FL, USA","US","USA",-14400000
-"61646","2025-12-05 05:50:00.021","2026-12-03 07:52:51.829",61646,"Las Vegas Ballpark","Las Vegas","Las Vegas, NV, USA","US","USA",-25200000
+"2333","2025-10-10 00:01:51.664","2026-12-04 22:11:14.123",2333,"Capital One Arena","Washington","Washington, DC, USA","US","USA",-14400000
+"2366","2025-10-10 00:34:37.568","2026-12-04 22:11:14.123",2366,"Kaseya Center","Miami","Miami, FL, USA","US","USA",-14400000
+"4478","2025-10-10 00:39:51.358","2026-12-04 22:11:14.123",4478,"FedExForum","Memphis","Memphis, TN, USA","US","USA",-18000000
+"4728","2025-10-10 00:03:12.716","2026-12-04 22:11:14.066",4728,"Delta Center","Salt Lake City","Salt Lake City, UT, USA","US","USA",-21600000
+"70408","2025-10-10 00:43:44.999","2026-12-04 22:11:14.066",70408,"Chase Center","San Francisco","San Francisco, CA, USA","US","USA",-25200000
+"2578","2025-10-10 00:31:17.223","2026-12-04 22:11:12.950",2578,"State Farm Arena","Atlanta","Atlanta, GA, USA","US","USA",-14400000
+"6911","2025-10-10 00:31:40.993","2026-12-04 22:11:12.950",6911,"Spectrum Center","Charlotte","Charlotte, NC, USA","US","USA",-14400000
+"8381","2025-10-10 00:33:52.329","2026-12-04 22:11:12.950",8381,"Moda Center - Complex","Portland","Portland, OR, USA","US","USA",-25200000
+"2447","2025-10-10 00:31:27.461","2026-12-04 22:11:12.948",2447,"Kia Center (Formerly Amway Center)","Orlando","Orlando, FL, USA","US","USA",-14400000
+"2915","2025-10-10 00:39:59.508","2026-12-04 22:11:12.948",2915,"Smoothie King Center","New Orleans","New Orleans, LA, USA","US","USA",-18000000
+"37407","2025-10-10 00:38:22.874","2026-12-04 22:11:12.948",37407,"Fiserv Forum","Milwaukee","Milwaukee, WI, USA","US","USA",-18000000
+"3254","2025-10-10 00:33:07.952","2026-12-04 22:11:11.969",3254,"Target Center","Minneapolis","Minneapolis, MN, USA","US","USA",-18000000
+"3708","2025-10-10 00:00:07.702","2026-12-04 22:11:11.969",3708,"Madison Square Garden","New York","New York, NY, USA","US","USA",-14400000
+"4533","2025-10-10 00:41:52.394","2026-12-04 22:11:11.969",4533,"Frost Bank Center (Formerly AT&T Center)","San Antonio","San Antonio, TX, USA","US","USA",-21600000
+"4577","2025-10-10 00:35:47.818","2026-12-04 22:11:11.969",4577,"American Airlines Center","Dallas","Dallas, TX, USA","US","USA",-21600000
+"4319","2025-10-10 00:00:28.267","2026-12-04 22:11:11.968",4319,"Xfinity Mobile Arena (formerly Wells Fargo Center Philadelphia)","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
+"23645","2025-10-10 00:34:04.056","2026-12-04 22:11:10.961",23645,"Golden 1 Center","Sacramento","Sacramento, CA, USA","US","USA",-28800000
+"1694","2025-10-10 00:40:33.171","2026-12-04 22:11:10.961",1694,"Mortgage Matchup Center (formerly PHX Arena)","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
+"150077022","2025-10-10 00:34:11.208","2026-12-04 22:11:10.923",150077022,"Intuit Dome","Inglewood","Inglewood, CA, USA","US","USA",-28800000
+"2747","2025-10-10 00:33:41.585","2026-12-04 22:11:10.923",2747,"Gainbridge Fieldhouse","Indianapolis","Indianapolis, IN, USA","US","USA",-18000000
+"2242","2025-10-10 00:03:05.005","2026-12-04 22:11:10.923",2242,"Ball Arena","Denver","Denver, CO, USA","US","USA",-25200000
+"17278","2025-10-10 00:31:48.923","2026-12-04 22:11:10.077",17278,"Barclays Center","Brooklyn","Brooklyn, NY, USA","US","USA",-18000000
+"4706","2025-10-10 00:35:53.319","2026-12-04 22:11:09.977",4706,"Toyota Center","Houston","Houston, TX, USA","US","USA",-21600000
+"26803","2025-10-10 00:14:15.428","2026-12-04 22:11:09.816",26803,"Little Caesars Arena","Detroit","Detroit, MI, USA","US","USA",-14400000
+"1934","2025-10-10 00:26:49.954","2026-12-04 22:11:09.221",1934,"Crypto.com Arena","Los Angeles","Los Angeles, CA, USA","US","USA",-28800000
+"4090","2025-10-10 00:42:36.854","2026-12-04 22:11:09.077",4090,"Paycom Center","Oklahoma City","Oklahoma City, OK, USA","US","USA",-21600000
+"4026","2025-10-10 00:33:09.916","2026-12-04 22:11:08.260",4026,"Rocket Arena (formerly Rocket Mortgage FieldHouse)","Cleveland","Cleveland, OH, USA","US","USA",-18000000
+"6656","2025-10-10 00:20:22.581","2026-12-04 22:11:08.099",6656,"TD Garden","Boston","Boston, MA, USA","US","USA",-18000000
+"2734","2025-10-10 00:02:50.301","2026-12-04 22:11:07.357",2734,"United Center","Chicago","Chicago, IL, USA","US","USA",-21600000
+"92855","2025-10-10 02:03:10.915","2026-12-04 22:11:03.504",92855,"Moody Center","Austin","Austin, TX, USA","US","USA",-21600000
+"67069","2026-11-19 22:43:54.305","2026-12-04 22:10:40.200",67069,"UPMC Events Center at Robert Morris University","Moon Township","Moon Township, PA, USA","US","USA",-18000000
+"23431","2026-11-19 22:43:57.019","2026-12-04 22:10:39.585",23431,"Alaska Airlines Center","Anchorage","Anchorage, AK, USA","US","USA",-32400000
+"4198","2026-09-30 22:04:02.444","2026-12-04 22:10:37.016",4198,"Gill Coliseum","Corvallis","Corvallis, OR, USA","US","USA",-28800000
+"20400","2026-12-03 07:57:41.415","2026-12-04 22:10:36.154",20400,"Matthew Knight Arena","Eugene","Eugene, OR, USA","US","USA",-28800000
+"4267","2026-10-26 22:04:33.912","2026-12-04 22:10:36.154",4267,"Liacouras Center","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
+"2588","2025-10-10 01:40:43.364","2026-12-04 22:10:36.154",2588,"Stegeman Coliseum","Athens","Athens, GA, USA","US","USA",-18000000
+"4512","2026-09-18 14:53:37.158","2026-12-04 22:10:36.154",4512,"Memorial Gymnasium","Nashville","Nashville, TN, USA","US","USA",-21600000
+"14992","2026-10-19 22:03:55.158","2026-12-04 22:10:21.319",14992,"Viejas Arena","San Diego","San Diego, CA, USA","US","USA",-28800000
+"4063","2025-10-10 00:02:25.875","2026-12-04 22:09:57.038",4063,"Nationwide Arena","Columbus","Columbus, OH, USA","US","USA",-14400000
+"3573","2025-10-10 00:21:42.904","2026-12-04 22:09:56.180",3573,"KeyBank Center","Buffalo","Buffalo, NY, USA","US","USA",-14400000
+"94210","2025-10-10 00:01:30.607","2026-12-04 22:09:55.985",94210,"Climate Pledge Arena","Seattle","Seattle, WA, USA","US","USA",-25200000
+"23463","2025-10-10 00:02:42.755","2026-12-04 22:09:55.985",23463,"T-Mobile Arena","Las Vegas","Las Vegas, NV, USA","US","USA",-25200000
+"3263","2025-10-10 00:06:24.438","2026-12-04 22:09:55.318",3263,"Grand Casino Arena","Saint Paul","Saint Paul, MN, USA","US","USA",-21600000
+"92856","2025-10-10 00:00:25.076","2026-12-04 22:09:55.318",92856,"UBS Arena","Elmont","Elmont, NY, USA","US","USA",-18000000
+"10974","2025-10-10 00:00:59.695","2026-12-04 22:09:55.318",10974,"PPG Paints Arena","Pittsburgh","Pittsburgh, PA, USA","US","USA",-18000000
+"1848","2025-10-10 00:26:52.560","2026-12-04 22:09:55.199",1848,"Honda Center","Anaheim","Anaheim, CA, USA","US","USA",-25200000
+"3750","2025-10-10 00:00:11.725","2026-12-04 22:09:55.199",3750,"Prudential Center","Newark","Newark, NJ, USA","US","USA",-18000000
+"6983","2025-10-10 00:04:45.375","2026-12-04 22:09:54.395",6983,"Amerant Bank Arena (Formerly FLA Live Arena)","Sunrise","Sunrise, FL, USA","US","USA",-18000000
+"9243","2025-10-10 05:00:09.845","2026-12-04 22:09:54.360",9243,"AT&T Stadium","Arlington","Arlington, TX, USA","US","USA",-21600000
+"18429","2025-10-11 06:28:41.690","2026-12-04 22:09:53.447",18429,"Lenovo Center (formerly PNC Arena)","Raleigh","Raleigh, NC, USA","US","USA",-18000000
+"4523","2025-10-10 00:00:00.016","2026-12-04 22:09:53.447",4523,"Bridgestone Arena","Nashville","Nashville, TN, USA","US","USA",-21600000
+"2513","2025-10-10 00:00:03.475","2026-12-04 22:09:52.517",2513,"Benchmark International Arena (Formerly Amalie Arena)","Tampa","Tampa, FL, USA","US","USA",-18000000
+"2039","2025-10-10 00:02:04.525","2026-12-04 22:09:52.516",2039,"SAP Center","San Jose","San Jose, CA, USA","US","USA",-28800000
+"3356","2025-10-10 00:03:56.436","2026-12-04 22:09:51.451",3356,"Enterprise Center","St. Louis","St. Louis, MO, USA","US","USA",-21600000
+"4750","2026-01-16 22:59:46.442","2026-12-04 22:08:59.432",4750,"Rice Eccles Stadium","Salt Lake City","Salt Lake City, UT, USA","US","USA",-25200000
+"2309","2025-10-10 05:00:12.427","2026-12-04 22:08:45.814",2309,"Northwest Stadium (Formerly Commanders Field)","Landover","Landover, MD, USA","US","USA",-18000000
+"4509","2025-10-10 05:01:28.037","2026-12-04 22:08:45.253",4509,"Nissan Stadium","Nashville","Nashville, TN, USA","US","USA",-21600000
+"86298","2025-10-10 05:00:18.295","2026-12-04 22:08:45.253",86298,"Allegiant Stadium","Las Vegas","Las Vegas, NV, USA","US","USA",-28800000
+"3130","2025-10-10 05:04:22.016","2026-12-04 22:08:45.253",3130,"Ford Field","Detroit","Detroit, MI, USA","US","USA",-18000000
+"4695","2025-10-10 05:00:17.250","2026-12-04 22:08:45.253",4695,"Reliant Stadium","Houston","Houston, TX, USA","US","USA",-21600000
+"2346","2025-10-10 05:05:34.487","2026-12-04 22:08:44.982",2346,"EverBank Stadium","Jacksonville","Jacksonville, FL, USA","US","USA",-18000000
+"24207","2025-10-10 05:00:17.362","2026-12-04 22:08:44.982",24207,"US Bank Stadium","Minneapolis","Minneapolis, MN, USA","US","USA",-21600000
+"2506","2025-10-10 05:00:04.430","2026-12-04 22:08:44.101",2506,"Raymond James Stadium","Tampa","Tampa, FL, USA","US","USA",-18000000
+"4866","2025-10-11 05:06:39.879","2026-12-04 22:08:44.064",4866,"Lumen Field at Lumen Field Event - Complex","Seattle","Seattle, WA, USA","US","USA",-28800000
+"20763","2025-10-10 05:01:09.712","2026-12-04 22:08:43.998",20763,"Levi's Stadium","Santa Clara","Santa Clara, CA, USA","US","USA",-28800000
+"1695","2025-10-10 05:00:10.559","2026-12-04 22:08:42.991",1695,"State Farm Stadium","Glendale","Glendale, AZ, USA","US","USA",-25200000
+"81702","2025-10-10 05:00:02.780","2026-12-04 22:08:42.991",81702,"SoFi Stadium","Inglewood","Inglewood, CA, USA","US","USA",-28800000
+"3297","2025-10-10 05:02:37.861","2026-12-04 22:08:42.991",3297,"GEHA Field at Arrowhead Stadium","Kansas City","Kansas City, MO, USA","US","USA",-21600000
+"12236","2025-10-10 05:00:06.663","2026-12-04 22:08:42.991",12236,"MetLife Stadium","East Rutherford","East Rutherford, NJ, USA","US","USA",-18000000
+"3866","2025-10-10 05:00:19.252","2026-12-04 22:08:42.951",3866,"Bank of America Stadium","Charlotte","Charlotte, NC, USA","US","USA",-18000000
+"4268","2025-10-10 05:01:55.777","2026-12-04 22:08:42.951",4268,"Lincoln Financial Field","Philadelphia","Philadelphia, PA, USA","US","USA",-18000000
+"2970","2025-10-10 05:00:43.620","2026-12-04 22:08:42.938",2970,"M&T Bank Stadium","Baltimore","Baltimore, MD, USA","US","USA",-18000000
+"2932","2025-10-10 05:03:18.475","2026-12-04 22:08:42.938",2932,"Caesars Superdome","New Orleans","New Orleans, LA, USA","US","USA",-21600000
+"27372","2025-10-10 05:00:05.510","2026-12-04 22:08:42.938",27372,"Mercedes-Benz Stadium","Atlanta","Atlanta, GA, USA","US","USA",-18000000
+"4339","2025-10-10 05:00:20.383","2026-12-04 22:08:41.975",4339,"Acrisure Stadium","Pittsburgh","Pittsburgh, PA, USA","US","USA",-18000000
+"150217721","2026-02-11 00:22:40.178","2026-12-04 22:08:41.035",150217721,"Highmark Stadium","Orchard Park","Orchard Park, NY, USA","US","USA",-18000000
+"3027","2025-10-11 05:06:22.911","2026-12-04 22:08:39.993",3027,"Gillette Stadium","Foxborough","Foxborough, MA, USA","US","USA",-18000000
+"4914","2025-10-10 16:04:25.421","2026-12-04 22:08:37.596",4914,"Lambeau Field","Green Bay","Green Bay, WI, USA","US","USA",-21600000
+"2234","2025-10-10 05:02:18.388","2026-12-04 22:08:37.596",2234,"Empower Field at Mile High","Denver","Denver, CO, USA","US","USA",-25200000
+"2390","2025-10-10 05:00:08.977","2026-12-04 22:08:37.596",2390,"Hard Rock Stadium - Complex","Miami","Miami, FL, USA","US","USA",-18000000
+"3976","2025-10-10 05:00:18.883","2026-12-04 22:08:35.862",3976,"Paycor Stadium (formerly Paul Brown Stadium)","Cincinnati","Cincinnati, OH, USA","US","USA",-18000000
+"3995","2025-10-10 05:00:48.539","2026-12-04 22:08:33.995",3995,"Huntington Bank Field (Formerly Cleveland Browns Stadium)","Cleveland","Cleveland, OH, USA","US","USA",-18000000
+"6306","2025-10-10 05:02:48.313","2026-12-04 22:08:33.995",6306,"Lucas Oil Stadium","Indianapolis","Indianapolis, IN, USA","US","USA",-18000000
+"2718","2025-10-10 05:04:51.629","2026-12-04 22:08:33.697",2718,"Soldier Field","Chicago","Chicago, IL, USA","US","USA",-21600000
+"72946","2026-12-04 22:08:30.021","2026-12-04 22:08:30.021",72946,"Bullseye Event Center","Indianapolis","Indianapolis, IN, USA","US","USA",-18000000
+"2176","2025-10-10 22:01:40.373","2026-12-04 22:08:25.424",2176,"Petco Park - Complex","San Diego","San Diego, CA, USA","US","USA",-25200000
+"85028","2025-10-10 22:01:40.373","2026-12-04 22:08:25.424",85028,"Globe Life Field","Arlington","Arlington, TX, USA","US","USA",-18000000
+"6007","2025-10-15 22:02:22.565","2026-12-04 22:08:24.747",6007,"Nationals Park - Complex","Washington","Washington, DC, USA","US","USA",-14400000
+"26643","2025-10-10 22:01:40.373","2026-12-04 22:08:24.747",26643,"Truist Park","Atlanta","Atlanta, GA, USA","US","USA",-14400000
+"4241","2025-10-10 22:01:40.373","2026-12-04 22:08:24.747",4241,"Citizens Bank Park","Philadelphia","Philadelphia, PA, USA","US","USA",-14400000
+"4867","2025-10-10 22:01:49.731","2026-12-04 22:08:24.165",4867,"T-Mobile Park","Seattle","Seattle, WA, USA","US","USA",-25200000
+"2218","2025-10-25 22:03:11.162","2026-12-04 22:08:23.861",2218,"Coors Field","Denver","Denver, CO, USA","US","USA",-21600000
+"3117","2025-10-10 22:01:42.521","2026-12-04 22:08:23.146",3117,"Fifth Third Park (Formerly Comerica Park)","Detroit","Detroit, MI, USA","US","USA",-14400000
+"4686","2025-10-25 22:03:11.162","2026-12-04 22:08:23.146",4686,"Daikin Park - Complex","Houston","Houston, TX, USA","US","USA",-18000000
+"1780","2025-10-24 22:00:26.789","2026-12-04 22:08:23.039",1780,"Angel Stadium","Anaheim","Anaheim, CA, USA","US","USA",-25200000
+"3313","2025-10-15 22:02:22.565","2026-12-04 22:08:20.848",3313,"Kauffman Stadium","Kansas City","Kansas City, MO, USA","US","USA",-18000000
+"3844","2025-10-24 22:00:26.789","2026-12-04 22:08:20.848",3844,"Yankee Stadium","Bronx","Bronx, NY, USA","US","USA",-14400000
+"4350","2025-10-11 22:00:08.492","2026-12-04 22:08:20.848",4350,"PNC Park","Pittsburgh","Pittsburgh, PA, USA","US","USA",-14400000
+"1647","2025-10-11 22:00:08.492","2026-12-04 22:08:20.452",1647,"Chase Field","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
+"4009","2025-10-10 22:01:40.373","2026-12-04 22:08:19.969",4009,"Progressive Field","Cleveland","Cleveland, OH, USA","US","USA",-14400000
+"2522","2025-10-10 22:01:40.373","2026-12-04 22:08:19.090",2522,"Tropicana Field","St. Petersburg","St. Petersburg, FL, USA","US","USA",-14400000
+"8399","2025-10-31 22:00:31.540","2026-12-04 22:08:17.951",8399,"Citi Field","Flushing","Flushing, NY, USA","US","USA",-14400000
+"3969","2025-10-31 22:00:12.117","2026-12-04 22:08:17.087",3969,"Great American Ball Park","Cincinnati","Cincinnati, OH, USA","US","USA",-14400000
+"83918","2025-10-11 22:00:08.492","2026-12-04 22:08:16.413",83918,"Sutter Health Park","Sacramento","Sacramento, CA, USA","US","USA",-25200000
+"16540","2025-10-11 06:57:25.941","2026-12-04 22:08:16.206",16540,"loanDepot Park","Miami","Miami, FL, USA","US","USA",-14400000
+"2978","2025-10-31 22:00:23.461","2026-12-04 22:08:16.206",2978,"Oriole Park at Camden Yards","Baltimore","Baltimore, MD, USA","US","USA",-14400000
+"1817","2025-10-11 05:10:13.933","2026-12-04 22:08:14.258",1817,"UNIQLO Field at Dodger Stadium","Los Angeles","Los Angeles, CA, USA","US","USA",-25200000
+"4944","2025-10-10 16:05:59.692","2026-12-04 22:08:14.258",4944,"American Family Field","Milwaukee","Milwaukee, WI, USA","US","USA",-18000000
+"3340","2025-10-15 22:02:22.565","2026-12-04 22:08:13.374",3340,"Busch Stadium","St. Louis","St. Louis, MO, USA","US","USA",-18000000
+"5765","2025-10-10 22:01:40.373","2026-12-04 22:08:12.613",5765,"Rate Field","Chicago","Chicago, IL, USA","US","USA",-18000000
+"1989","2025-10-25 22:03:11.162","2026-12-04 22:08:11.595",1989,"Oracle Park","San Francisco","San Francisco, CA, USA","US","USA",-25200000
+"2737","2025-10-10 22:01:40.373","2026-12-04 22:08:10.758",2737,"Wrigley Field","Chicago","Chicago, IL, USA","US","USA",-18000000
+"10901","2025-10-11 22:00:08.492","2026-12-04 22:08:09.983",10901,"Target Field","Minneapolis","Minneapolis, MN, USA","US","USA",-18000000
+"3025","2025-10-15 22:02:22.565","2026-12-04 22:08:09.135",3025,"Fenway Park","Boston","Boston, MA, USA","US","USA",-14400000
+"36251","2025-11-20 22:01:13.756","2026-12-04 22:07:56.255",36251,"CACTI Park of the Palm Beaches","West Palm Beach","West Palm Beach, FL, USA","US","USA",-14400000
+"2433","2025-11-05 22:00:12.146","2026-12-04 22:07:56.255",2433,"Roger Dean Stadium","Jupiter","Jupiter, FL, USA","US","USA",-14400000
+"6028","2025-11-14 22:00:12.956","2026-12-04 22:07:54.800",6028,"Peoria Sports Complex","Peoria","Peoria, AZ, USA","US","USA",-25200000
+"1682","2025-11-06 22:00:08.505","2026-12-04 22:07:54.800",1682,"Surprise Stadium","Surprise","Surprise, AZ, USA","US","USA",-25200000
+"1688","2025-11-21 22:00:26.517","2026-12-04 22:07:54.800",1688,"Tempe Diablo Stadium","Tempe","Tempe, AZ, USA","US","USA",-25200000
+"20263","2025-11-05 22:00:07.199","2026-12-04 22:07:54.800",20263,"Salt River Fields at Talking Stick","Scottsdale","Scottsdale, AZ, USA","US","USA",-25200000
+"84549","2025-11-22 22:00:40.934","2026-12-04 22:07:53.846",84549,"Clover Park","Port Saint Lucie","Port Saint Lucie, FL, USA","US","USA",-18000000
+"39553","2025-11-25 22:00:22.808","2026-12-04 22:07:53.846",39553,"Lee Health Sports Complex","Fort Myers","Fort Myers, FL, USA","US","USA",-18000000
+"20282","2025-11-05 22:00:07.535","2026-12-04 22:07:53.846",20282,"JetBlue Park","Fort Myers","Fort Myers, FL, USA","US","USA",-18000000
+"2492","2025-11-05 22:00:12.146","2026-12-04 22:07:53.475",2492,"Ed Smith Stadium","Sarasota","Sarasota, FL, USA","US","USA",-14400000
+"92911","2025-11-29 22:03:48.324","2026-12-04 22:07:53.475",92911,"TD Ballpark","Dunedin","Dunedin, FL, USA","US","USA",-14400000
+"37561","2025-11-27 22:00:40.175","2026-12-04 22:07:53.475",37561,"BayCare Ballpark","Clearwater","Clearwater, FL, USA","US","USA",-14400000
+"20289","2025-11-06 22:00:02.495","2026-12-04 22:07:52.652",20289,"Goodyear Ballpark","Goodyear","Goodyear, AZ, USA","US","USA",-25200000
+"94129","2025-11-30 22:00:13.020","2026-12-04 22:07:52.652",94129,"Hohokam Stadium","Mesa","Mesa, AZ, USA","US","USA",-25200000
+"2497","2025-11-25 22:00:15.577","2026-12-04 22:07:51.766",2497,"Publix Field At Joker Marchant Stadium","Lakeland","Lakeland, FL, USA","US","USA",-18000000
+"2501","2025-11-05 22:00:13.079","2026-12-04 22:07:51.766",2501,"George M. Steinbrenner Field","Tampa","Tampa, FL, USA","US","USA",-18000000
+"25211","2025-11-06 22:00:02.495","2026-12-04 22:07:50.400",25211,"Sloan Park","Mesa","Mesa, AZ, USA","US","USA",-25200000
+"10585","2025-11-06 22:00:05.784","2026-12-04 22:07:50.400",10585,"Camelback Ranch","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
+"2503","2025-11-22 22:00:37.977","2026-12-04 22:07:49.894",2503,"LECOM Park","Bradenton","Bradenton, FL, USA","US","USA",-18000000
+"66433","2025-11-19 22:01:57.017","2026-12-04 22:07:49.894",66433,"CoolToday Park","Venice","Venice, FL, USA","US","USA",-18000000
+"1678","2025-11-30 22:00:18.518","2026-12-04 22:07:47.993",1678,"Scottsdale Stadium","Scottsdale","Scottsdale, AZ, USA","US","USA",-25200000
+"67939","2025-11-24 22:00:06.294","2026-12-04 22:07:47.993",67939,"American Family Fields of Phoenix","Phoenix","Phoenix, AZ, USA","US","USA",-25200000
+"20291","2025-11-05 22:00:07.535","2026-12-04 22:07:09.590",20291,"Charlotte Sports Park","Port Charlotte","Port Charlotte, FL, USA","US","USA",-14400000
+"61646","2025-12-05 05:50:00.021","2026-12-04 22:06:40.934",61646,"Las Vegas Ballpark","Las Vegas","Las Vegas, NV, USA","US","USA",-25200000
 "150004944","2026-11-11 22:00:23.152","2026-12-01 22:00:38.990",150004944,"George Gervin GameAbove Center","Ypsilanti","Ypsilanti, MI, USA","US","USA",-18000000
 "150179734","2026-09-24 22:34:13.269","2026-11-28 18:27:13.408",150179734,"Oasis Mexican Kitchen & Bar","Lockport","Lockport, IL, USA","US","USA",-21600000
 "6017","2026-04-11 22:00:07.920","2026-11-28 18:20:38.065",6017,"LA Memorial Coliseum - Complex","Los Angeles","Los Angeles, CA, USA","US","USA",-25200000
@@ -222,8 +223,8 @@
 "1364","2025-10-16 00:35:48.881","2025-12-10 22:03:53.360",1364,"The O2","London","London, United Kingdom","GB","United Kingdom",
 "38318","2025-10-18 00:27:47.359","2025-11-26 22:07:15.369",38318,"First National Bank Arena","Jonesboro","Jonesboro, AR, USA","US","USA",-21600000
 "150066947","2025-11-26 22:06:55.375","2025-11-26 22:06:55.375",150066947,"William Lindsay White Civic Auditorium","Emporia","Emporia, KS, USA","US","USA",-21600000
-"62684","2025-10-10 01:38:16.744","2025-11-26 22:06:55.375",62684,"KSU Convocation Center","Kennesaw","Kennesaw, GA, USA","US","USA",-18000000
 "36783","2025-10-28 00:12:12.710","2025-11-26 22:06:55.375",36783,"McAlister Field House","Charleston","Charleston, SC, USA","US","USA",-18000000
+"62684","2025-10-10 01:38:16.744","2025-11-26 22:06:55.375",62684,"KSU Convocation Center","Kennesaw","Kennesaw, GA, USA","US","USA",-18000000
 "36500","2025-10-18 00:15:04.941","2025-11-25 22:02:14.062",36500,"Gallagher Center","Niagara Falls","Niagara Falls, NY, USA","US","USA",-18000000
 "150047909","2025-11-25 22:02:12.747","2025-11-25 22:02:12.747",150047909,"Superior Dome","Marquette","Marquette, MI, USA","US","USA",-18000000
 "150003618","2025-11-25 22:02:12.747","2025-11-25 22:02:12.747",150003618,"Sherman Field","Houghton","Houghton, MI, USA","US","USA",-18000000
