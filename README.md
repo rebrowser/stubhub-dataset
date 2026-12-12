@@ -1,6 +1,6 @@
 # StubHub Ticket Marketplace Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--11-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-158.3M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/stubhub)
+![Updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-158.5M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/stubhub)
 
 Daily snapshots of StubHub resale ticket listings, events, and venues with seating details, delivery types, and availability data across sports, concerts, and theater.
 
@@ -21,7 +21,7 @@ Per-event ticket listings from StubHub with section, row, seat, quantity, delive
 
 
 
-> **158,302,533** total records from 2024-03-31 to 2026-12-06, **up to 30,000** rows in this sample (0.02% of full dataset).
+> **158,443,653** total records from 2024-03-31 to 2026-12-06, **up to 30,000** rows in this sample (0.02% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](event-listings/chart-growth.svg)
@@ -37,7 +37,7 @@ Per-event ticket listings from StubHub with section, row, seat, quantity, delive
 | `faceValue` 🔒 | `float` | 87% | Face value of ticket in dollars (original printed price, 0 or null if not available) |
 | `section` | `string` | 100% | Section name/number (e.g., 116, 325, 104) |
 | `row` | `string` | 91% | Row within section - letter (A, B, GG), numeric (1-20+), or null if unassigned |
-| `seat` | `string` | 66% | Seat range (e.g., "5_6", "1_6", "12_13") or null if unassigned |
+| `seat` | `string` | 67% | Seat range (e.g., "5_6", "1_6", "12_13") or null if unassigned |
 | `seatFrom` | `string` | 38% | Starting seat number (e.g., "1", "5", "12") |
 | `seatTo` | `string` | 18% | Ending seat number (e.g., "6", "13") |
 | `quantity` | `float` | 100% | Number of tickets available in this listing (1-25, typically 2-8) |
@@ -71,12 +71,12 @@ Per-event ticket listings from StubHub with section, row, seat, quantity, delive
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Mobile Transfer ticket | 113,549,926 | `██████████████░░░░░░` 71.8% |
-| Mobile ticket | 41,928,427 | `█████░░░░░░░░░░░░░░░` 26.5% |
-| Print-at-Home ticket | 1,318,715 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
+| Mobile Transfer ticket | 113,968,366 | `██████████████░░░░░░` 72.0% |
+| Mobile ticket | 41,639,449 | `█████░░░░░░░░░░░░░░░` 26.3% |
+| Print-at-Home ticket | 1,318,836 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
 | Ticket delivery method: Mobile Transfer | 372,921 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
 | Delivery method: Mobile Transfer | 370,001 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
-| Physical ticket | 203,977 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
+| Physical ticket | 204,093 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 | Delivery method: Mobile | 198,905 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 | Ticket delivery method: Mobile | 198,197 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 | Delivery method: Print-at-Home | 6,370 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
@@ -91,16 +91,16 @@ Per-event ticket listings from StubHub with section, row, seat, quantity, delive
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Upper | 31,753,822 | `████████░░░░░░░░░░░░` 40.6% |
-| Lower | 22,107,282 | `██████░░░░░░░░░░░░░░` 28.3% |
-| Balcony | 5,205,728 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
-| Upper Level | 3,482,980 | `█░░░░░░░░░░░░░░░░░░░` 4.5% |
-| Middle | 3,439,392 | `█░░░░░░░░░░░░░░░░░░░` 4.4% |
-| Floor | 3,011,184 | `█░░░░░░░░░░░░░░░░░░░` 3.8% |
-| Mezzanine | 2,822,360 | `█░░░░░░░░░░░░░░░░░░░` 3.6% |
-| Loge | 2,199,667 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
-| 200 Level | 2,136,792 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
-| Upper Tier | 2,071,511 | `█░░░░░░░░░░░░░░░░░░░` 2.6% |
+| Upper | 31,835,482 | `████████░░░░░░░░░░░░` 40.6% |
+| Lower | 22,190,462 | `██████░░░░░░░░░░░░░░` 28.3% |
+| Balcony | 5,212,312 | `█░░░░░░░░░░░░░░░░░░░` 6.6% |
+| Upper Level | 3,494,126 | `█░░░░░░░░░░░░░░░░░░░` 4.5% |
+| Middle | 3,452,032 | `█░░░░░░░░░░░░░░░░░░░` 4.4% |
+| Floor | 3,020,030 | `█░░░░░░░░░░░░░░░░░░░` 3.8% |
+| Mezzanine | 2,827,922 | `█░░░░░░░░░░░░░░░░░░░` 3.6% |
+| Loge | 2,204,664 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
+| 200 Level | 2,140,866 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
+| Upper Tier | 2,079,148 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
 
 </details>
 
@@ -241,11 +241,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Event Listings
 
 
-[High Deal Score Listings (8+)](https://rebrowser.net/products/datasets/stubhub/event-listings/views/high-deal-score-listings) — 35,739,537 records
+[High Deal Score Listings (8+)](https://rebrowser.net/products/datasets/stubhub/event-listings/views/high-deal-score-listings) — 35,748,594 records
 
 ↳ `[{"field":"dealScore","op":"gte","value":8},{"sort":"dealScore DESC"}]`
 
-[Listings with Face Value Data](https://rebrowser.net/products/datasets/stubhub/event-listings/views/listings-with-face-value) — 99,751,568 records
+[Listings with Face Value Data](https://rebrowser.net/products/datasets/stubhub/event-listings/views/listings-with-face-value) — 99,751,609 records
 
 ↳ `[{"field":"faceValue","op":"gt","value":0},{"sort":"price ASC"}]`
 
@@ -253,11 +253,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"ticketTypeName","op":"is","value":"Mobile Transfer ticket"},{"sort":"price ASC"}]`
 
-[Lower Level Ticket Listings](https://rebrowser.net/products/datasets/stubhub/event-listings/views/lower-level-tickets) — 19,302,103 records
+[Lower Level Ticket Listings](https://rebrowser.net/products/datasets/stubhub/event-listings/views/lower-level-tickets) — 19,302,102 records
 
 ↳ `[{"field":"ticketClassName","op":"is","value":"Lower"},{"sort":"price ASC"}]`
 
-[Multi-Ticket Listings (4+ tickets)](https://rebrowser.net/products/datasets/stubhub/event-listings/views/multi-ticket-listings) — 70,395,181 records
+[Multi-Ticket Listings (4+ tickets)](https://rebrowser.net/products/datasets/stubhub/event-listings/views/multi-ticket-listings) — 70,395,400 records
 
 ↳ `[{"field":"quantity","op":"gte","value":4},{"sort":"quantity DESC"}]`
 
@@ -281,7 +281,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"isFastSelling","op":"isTrue"},{"sort":"minPrice ASC"}]`
 
-[Upcoming Events (Next 30 Days)](https://rebrowser.net/products/datasets/stubhub/events/views/upcoming-events) — 452 records
+[Upcoming Events (Next 30 Days)](https://rebrowser.net/products/datasets/stubhub/events/views/upcoming-events) — 469 records
 
 ↳ `[{"field":"eventStartDatetime","op":"gte","value":"now"},{"field":"eventStartDatetime","op":"lte","value":"now+30d"},{"sort":"eventStartDatetime ASC"}]`
 
