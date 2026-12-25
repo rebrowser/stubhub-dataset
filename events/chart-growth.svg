@@ -57,7 +57,7 @@
   
   
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,240 133,201 163,200 193,193 223,193 253,153 283,152 313,152 343,151 373,151 403,151 433,151 463,151 493,150 523,147 553,146 583,146 613,144 643,144 673,52 703,51 733,50 763,50 793,50 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,240 133,201 163,200 193,193 223,193 253,153 283,152 313,152 343,152 373,151 403,151 433,151 463,151 493,150 523,147 553,146 583,146 613,144 643,144 673,52 703,51 733,51 763,50 793,50 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"

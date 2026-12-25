@@ -17,60 +17,60 @@
   <line x1="58" y1="236" x2="848" y2="236"
            stroke="#e1e4e8" stroke-width="1" stroke-dasharray="4,3" />
   <!-- bars (Added, right axis) -->
-  <rect x="59" y="216" width="28" height="24"
+  <rect x="59" y="210" width="28" height="30"
           rx="1" fill="#22c55eb3" />
-  <rect x="89" y="210" width="28" height="30"
+  <rect x="89" y="202" width="28" height="38"
           rx="1" fill="#22c55eb3" />
-  <rect x="119" y="183" width="28" height="57"
+  <rect x="119" y="168" width="28" height="72"
           rx="1" fill="#22c55eb3" />
-  <rect x="149" y="186" width="28" height="54"
+  <rect x="149" y="172" width="28" height="68"
           rx="1" fill="#22c55eb3" />
-  <rect x="179" y="204" width="28" height="36"
+  <rect x="179" y="195" width="28" height="45"
           rx="1" fill="#22c55eb3" />
-  <rect x="209" y="206" width="28" height="34"
+  <rect x="209" y="197" width="28" height="43"
           rx="1" fill="#22c55eb3" />
-  <rect x="239" y="174" width="28" height="66"
+  <rect x="239" y="156" width="28" height="84"
           rx="1" fill="#22c55eb3" />
-  <rect x="269" y="187" width="28" height="53"
+  <rect x="269" y="173" width="28" height="67"
           rx="1" fill="#22c55eb3" />
-  <rect x="299" y="185" width="28" height="55"
+  <rect x="299" y="170" width="28" height="70"
           rx="1" fill="#22c55eb3" />
-  <rect x="329" y="195" width="28" height="45"
+  <rect x="329" y="183" width="28" height="57"
           rx="1" fill="#22c55eb3" />
-  <rect x="359" y="196" width="28" height="44"
+  <rect x="359" y="184" width="28" height="56"
           rx="1" fill="#22c55eb3" />
-  <rect x="389" y="195" width="28" height="45"
+  <rect x="389" y="183" width="28" height="57"
           rx="1" fill="#22c55eb3" />
-  <rect x="419" y="182" width="28" height="58"
+  <rect x="419" y="166" width="28" height="74"
           rx="1" fill="#22c55eb3" />
-  <rect x="449" y="194" width="28" height="46"
+  <rect x="449" y="182" width="28" height="58"
           rx="1" fill="#22c55eb3" />
-  <rect x="479" y="193" width="28" height="47"
+  <rect x="479" y="182" width="28" height="58"
           rx="1" fill="#22c55eb3" />
-  <rect x="509" y="196" width="28" height="44"
+  <rect x="509" y="185" width="28" height="55"
           rx="1" fill="#22c55eb3" />
-  <rect x="539" y="191" width="28" height="49"
+  <rect x="539" y="180" width="28" height="60"
           rx="1" fill="#22c55eb3" />
-  <rect x="569" y="172" width="28" height="68"
+  <rect x="569" y="156" width="28" height="84"
           rx="1" fill="#22c55eb3" />
-  <rect x="599" y="176" width="28" height="64"
+  <rect x="599" y="165" width="28" height="75"
           rx="1" fill="#22c55eb3" />
   <rect x="629" y="73" width="28" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="659" y="135" width="28" height="105"
+  <rect x="659" y="126" width="28" height="114"
           rx="1" fill="#22c55eb3" />
-  <rect x="689" y="153" width="28" height="87"
+  <rect x="689" y="143" width="28" height="97"
           rx="1" fill="#22c55eb3" />
-  <rect x="719" y="153" width="28" height="87"
+  <rect x="719" y="119" width="28" height="121"
           rx="1" fill="#22c55eb3" />
-  <rect x="749" y="163" width="28" height="77"
+  <rect x="749" y="130" width="28" height="110"
           rx="1" fill="#22c55eb3" />
-  <rect x="779" y="181" width="28" height="59"
+  <rect x="779" y="151" width="28" height="89"
           rx="1" fill="#22c55eb3" />
-  <rect x="809" y="224" width="28" height="16"
+  <rect x="809" y="188" width="28" height="52"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,236 133,229 163,222 193,218 223,213 253,205 283,198 313,191 343,185 373,180 403,174 433,166 463,161 493,155 523,149 553,143 583,134 613,126 643,105 673,91 703,80 733,69 763,60 793,52 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,236 133,229 163,222 193,217 223,213 253,204 283,198 313,190 343,185 373,179 403,173 433,166 463,160 493,154 523,148 553,142 583,134 613,126 643,109 673,98 703,88 733,75 763,64 793,55 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
@@ -84,7 +84,7 @@
   <!-- right y-axis labels (Added) -->
   <text x="854" y="56" text-anchor="start"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#22c55e"
-           >5M</text>
+           >4M</text>
   <text x="854" y="149" text-anchor="start"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#22c55e"
            >2M</text>
