@@ -17,48 +17,46 @@
   <line x1="58" y1="236" x2="848" y2="236"
            stroke="#e1e4e8" stroke-width="1" stroke-dasharray="4,3" />
   <!-- bars (Added, right axis) -->
-  <rect x="60" y="73" width="37" height="167"
+  <rect x="60" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="99" y="216" width="37" height="24"
+  <rect x="101" y="115" width="39" height="125"
           rx="1" fill="#22c55eb3" />
-  <rect x="138" y="168" width="37" height="72"
+  <rect x="142" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="177" y="216" width="37" height="24"
+  <rect x="183" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="216" y="216" width="37" height="24"
+  <rect x="224" y="115" width="39" height="125"
           rx="1" fill="#22c55eb3" />
-  <rect x="255" y="168" width="37" height="72"
+  <rect x="265" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="294" y="216" width="37" height="24"
+  <rect x="306" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="333" y="216" width="37" height="24"
+  <rect x="347" y="115" width="39" height="125"
           rx="1" fill="#22c55eb3" />
-  <rect x="372" y="168" width="37" height="72"
+  <rect x="388" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="411" y="216" width="37" height="24"
+  <rect x="429" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="450" y="216" width="37" height="24"
+  <rect x="470" y="156" width="39" height="84"
           rx="1" fill="#22c55eb3" />
-  <rect x="489" y="192" width="37" height="48"
+  <rect x="511" y="73" width="39" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="528" y="144" width="37" height="96"
+  <rect x="552" y="156" width="39" height="84"
           rx="1" fill="#22c55eb3" />
-  <rect x="567" y="192" width="37" height="48"
+  <rect x="593" y="198" width="39" height="42"
           rx="1" fill="#22c55eb3" />
-  <rect x="606" y="216" width="37" height="24"
+  <rect x="634" y="73" width="39" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="645" y="144" width="37" height="96"
+  <rect x="675" y="115" width="39" height="125"
           rx="1" fill="#22c55eb3" />
-  <rect x="684" y="168" width="37" height="72"
+  <rect x="716" y="156" width="39" height="84"
           rx="1" fill="#22c55eb3" />
-  <rect x="723" y="192" width="37" height="48"
+  <rect x="757" y="115" width="39" height="125"
           rx="1" fill="#22c55eb3" />
-  <rect x="762" y="168" width="37" height="72"
-          rx="1" fill="#22c55eb3" />
-  <rect x="801" y="192" width="37" height="48"
+  <rect x="798" y="156" width="39" height="84"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="78,240 117,235 156,221 195,216 234,211 273,196 312,191 351,186 390,172 429,167 468,162 507,152 546,133 585,123 624,118 663,99 702,84 741,74 780,60 819,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="79,240 120,225 161,220 202,215 243,200 284,195 325,190 366,175 407,170 448,165 489,155 530,135 571,125 612,120 653,100 694,85 735,75 776,60 817,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
@@ -68,14 +66,14 @@
            >226</text>
   <text x="52" y="240" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >206</text>
+           >207</text>
   <!-- right y-axis labels (Added) -->
   <text x="854" y="56" text-anchor="start"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#22c55e"
-           >7</text>
+           >4</text>
   <text x="854" y="149" text-anchor="start"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#22c55e"
-           >4</text>
+           >2</text>
   <text x="854" y="240" text-anchor="start"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#22c55e"
            >0</text>
@@ -87,19 +85,16 @@
   <line x1="848" y1="50" x2="848" y2="240"
            stroke="#e1e4e8" stroke-width="1" />
   <!-- x-axis labels -->
-  <text x="78" y="256" text-anchor="middle"
+  <text x="79" y="256" text-anchor="middle"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >Jun 28</text>
-  <text x="312" y="256" text-anchor="middle"
+           >Jul 12</text>
+  <text x="325" y="256" text-anchor="middle"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >Aug 23</text>
-  <text x="546" y="256" text-anchor="middle"
+           >Aug 30</text>
+  <text x="571" y="256" text-anchor="middle"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >Oct 18</text>
-  <text x="780" y="256" text-anchor="middle"
-           font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >Dec 6</text>
-  <text x="819" y="256" text-anchor="middle"
+           >Oct 25</text>
+  <text x="817" y="256" text-anchor="middle"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
            >Dec 13</text>
 </svg>
